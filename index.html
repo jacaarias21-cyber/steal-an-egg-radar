@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10101b">
+  <title>STEAL AN EGG RADAR</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand"><span class="orb">◈</span><div><b>STEAL AN EGG</b><small>PUBLIC SERVER RADAR</small></div></div>
+      <span id="status" class="status">CONECTANDO</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">ROBLOX · LIVE SERVER MONITOR</p>
+      <h1>SERVER <span>RADAR</span></h1>
+      <p class="sub">Consulta servidores públicos y su ocupación.</p>
+      <div class="stats">
+        <article><small>SERVIDORES EN LISTA</small><strong id="serverCount">—</strong></article>
+        <article><small>JUGADORES EN LISTA</small><strong id="playerCount">—</strong></article>
+        <article><small>ÚLTIMA ACTUALIZACIÓN</small><strong id="updated">—</strong></article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><div><p class="eyebrow">EXPERIENCIA</p><h2>Servidores públicos</h2></div><button id="refresh">↻ Actualizar</button></div>
+      <div id="message" class="message">Consultando Roblox…</div>
+      <div class="table-wrap">
+        <table><thead><tr><th>Servidor</th><th>Jugadores</th><th>Ocupación</th><th>Ping</th></tr></thead>
+          <tbody id="rows"><tr><td colspan="4">Cargando datos…</td></tr></tbody>
+        </table>
+      </div>
+      <p class="footnote">Los identificadores de servidor se muestran parcialmente. Esta página no puede detectar huevos ni objetos internos que Roblox no publique.</p>
+    </section>
+    <footer>Proyecto independiente de fans · No afiliado con Roblox.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
